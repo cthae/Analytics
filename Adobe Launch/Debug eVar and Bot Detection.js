@@ -1,4 +1,4 @@
-  try{//Debugging evar logic. Requires s.apl(), adjust the DL name. Meant to run from doPlugins()
+  try{//Debugging evar logic. Requires s.apl(), adjust the DL name. Meant to run from doPlugins(). This is for Appmeasurement rather than WebSDK, but little changes when switched to WebSDK.
 
   function aiUserAgentMatch() {
     try {
